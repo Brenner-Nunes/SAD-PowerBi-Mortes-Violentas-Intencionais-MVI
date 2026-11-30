@@ -187,8 +187,7 @@ Números extraídos do `DATASET_FORMATADO.csv` (**87.278 vítimas**, 186 municí
 ### Passos
 
 ```bash
-git clone https://github.com/ItaloKaua288/SAD-PowerBi-Mortes-Violentas-Intencionais-MVI.git
-cd SAD-PowerBi-Mortes-Violentas-Intencionais-MVI
+ https://github.com/Brenner-Nunes/SAD-PowerBi-Mortes-Violentas-Intencionais-MVI
 ```
 
 1. **Banco de dados:** crie o banco `MVI-SDS` no PostgreSQL e configure a conexão `MVI-SDS` no Pentaho (host, usuário e senha).
