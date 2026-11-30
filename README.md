@@ -137,20 +137,6 @@ erDiagram
 
 ---
 
-## 📈 Dashboard (Power BI)
-
-O relatório possui **5 páginas**, todas com filtros (slicers) por data, ano, região, município, sexo, idade, faixa etária e natureza jurídica:
-
-| Página | Conteúdo |
-|---|---|
-| **Visão Geral** | Cartões com total de vítimas, variação anual e média por município; evolução histórica anual; municípios mais afetados; vítimas por faixa etária; distribuição por natureza jurídica e por região. |
-| **Temporal** | Evolução histórica, matriz de sazonalidade (mês × dia da semana) e matriz trimestral (Q1 a Q4). |
-| **Demográfico** | Cruzamentos sexo × natureza jurídica, faixa etária × natureza jurídica e sexo × faixa etária, além da evolução histórica por sexo. |
-| **Geográfico** | Mapa do número de vítimas e mapas coropléticos da **taxa de MVI por 100 mil habitantes** (vítimas masculinas, femininas, impacto de feminicídio e impacto em menores), usando o shapefile/TopoJSON dos municípios de PE. |
-| **Detalhamento OLAP** | Tabela detalhada região geográfica × natureza jurídica, com todos os filtros para drill-down. |
-
----
-
 ## 📊 Panorama dos dados
 
 Números extraídos do `DATASET_FORMATADO.csv` (**87.278 vítimas**, 186 municípios):
